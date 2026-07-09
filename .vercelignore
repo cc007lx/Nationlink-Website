@@ -1,0 +1,6 @@
+# Not needed by the live site — keeps the deployment lean
+.claude
+Nationlink Hero.dc.html
+support.js
+_ds/nationlink-design-system-ef540f81-3dfc-4149-b4bc-b3987fb3fe25/_ds_bundle.js
+assets/logo/sambayaran-alt.png

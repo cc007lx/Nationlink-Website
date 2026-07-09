@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <link rel="stylesheet" href="_ds/nationlink-design-system-ef540f81-3dfc-4149-b4bc-b3987fb3fe25/colors_and_type.css">
+  <script src="_ds/nationlink-design-system-ef540f81-3dfc-4149-b4bc-b3987fb3fe25/_ds_bundle.js"></script>
+  <style>
+    html, body { margin: 0; padding: 0; background: #141a29; }
+    a { color: #FFFFFF; text-decoration: none; }
+    a:hover { color: #F5A623; }
+  </style>
+</helmet>
+
+<section data-screen-label="Hero" style="min-height: 100vh; display: flex; flex-direction: column; background: #141a29; overflow: hidden;">
+
+  <!-- Warm gradient accent stripe -->
+  <div style="height: 5px; flex-shrink: 0; background: linear-gradient(90deg, #F5A623 0%, #F26B3A 50%, #F03E1B 100%);"></div>
+
+  <!-- Nav -->
+  <header style="display: flex; align-items: center; justify-content: space-between; gap: 32px; padding: 20px 64px;">
+    <div style="display: flex; align-items: center; gap: 48px;">
+      <a href="#" style="display: flex; align-items: center;">
+        <img src="assets/logo/nationlink-logo-white.png" alt="nationlink" style="height: 56px; width: auto; display: block; margin: -12px 0;">
+      </a>
+      <nav style="display: flex; align-items: center; gap: 32px;">
+        <a href="#" style="font-family: 'Poppins', sans-serif; font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,0.85);" style-hover="color: #F5A623;">Products</a>
+        <a href="#" style="font-family: 'Poppins', sans-serif; font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,0.85);" style-hover="color: #F5A623;">Compliance</a>
+        <a href="#" style="font-family: 'Poppins', sans-serif; font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,0.85);" style-hover="color: #F5A623;">About</a>
+      </nav>
+    </div>
+    <div style="display: flex; align-items: center; gap: 28px;">
+      <a href="#" style="font-family: 'Poppins', sans-serif; font-size: 13.5px; font-weight: 500; color: rgba(255,255,255,0.85);" style-hover="color: #F5A623;">Sign In</a>
+      <sc-if value="{{ showNavCta }}" hint-placeholder-val="{{ true }}">
+        <x-import component-from-global-scope="NationlinkDesignSystem_ef540f.Button" variant="primary" hint-size="120px,38px">Talk to Us</x-import>
+      </sc-if>
+    </div>
+  </header>
+
+  <!-- Centered hero content -->
+  <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 48px 64px; gap: 0;">
+
+    <div style="border: 1px solid rgba(255,255,255,0.22); border-radius: 999px; padding: 9px 20px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: #F5A623;">Linking the Nation, Transforming Lives</div>
+
+    <h1 style="font-family: 'Nunito', sans-serif; font-weight: 900; font-size: clamp(44px, 5.6vw, 78px); letter-spacing: -1.5px; text-transform: uppercase; line-height: 1.04; color: #FFFFFF; margin: 36px 0 0; max-width: 1060px; text-wrap: balance;">The same rails as big banks.<br>None of the overhead.</h1>
+
+    <p style="font-family: 'Poppins', sans-serif; font-weight: 300; font-size: 17px; line-height: 1.7; color: rgba(255,255,255,0.75); max-width: 620px; margin: 28px 0 0;">Nationlink connects rural banks, cooperatives, and microfinance NGOs to the National Retail Payment System — so your members transact like big-bank customers, and your institution keeps the relationship.</p>
+
+    <div style="margin-top: 40px; display: flex; justify-content: center;">
+      <x-import component-from-global-scope="NationlinkDesignSystem_ef540f.Button" variant="{{ ctaVariant }}" hint-size="170px,42px">Become a Partner</x-import>
+    </div>
+  </div>
+
+  <!-- Trust anchors -->
+  <sc-if value="{{ showTrustRow }}" hint-placeholder-val="{{ true }}">
+    <div style="display: flex; align-items: center; justify-content: center; gap: 16px; flex-wrap: wrap; padding: 0 64px 56px; font-family: 'Nunito', sans-serif; font-weight: 800; font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: rgba(255,255,255,0.45);">
+      <span>BSP-Licensed EMI</span>
+      <span style="color: rgba(255,255,255,0.25);">·</span>
+      <span>Operator of Payment System</span>
+      <span style="color: rgba(255,255,255,0.25);">·</span>
+      <span>Affiliate Switch Network</span>
+    </div>
+  </sc-if>
+
+</section>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;ctaVariant&quot;: { &quot;editor&quot;: &quot;enum&quot;, &quot;options&quot;: [&quot;primary&quot;, &quot;gradient&quot;], &quot;default&quot;: &quot;primary&quot;, &quot;tsType&quot;: &quot;'primary' | 'gradient'&quot;, &quot;section&quot;: &quot;Hero&quot; },
+  &quot;showNavCta&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Nav&quot; },
+  &quot;showTrustRow&quot;: { &quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Hero&quot; }
+}">
+class Component extends DCLogic {
+  renderVals() {
+    return {
+      showNavCta: this.props.showNavCta ?? true,
+      showTrustRow: this.props.showTrustRow ?? true,
+      ctaVariant: this.props.ctaVariant ?? 'primary',
+    };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+# local dev tooling (PowerShell static server + WebGL capture output)
+.claude/
+
+# unused leftovers from the reverted 3D globe experiment (recoverable:
+# three.min.js lives in ../hero-design, textures re-download from
+# solarsystemscope.com)
+assets/three.min.js
+assets/earth-day.jpg
+assets/earth-night.jpg
+
+# OS junk
+.DS_Store
+Thumbs.db

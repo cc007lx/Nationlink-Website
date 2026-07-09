@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 140" width="520" height="140" role="img" aria-label="nationlink (on dark)">
+  <defs>
+    <linearGradient id="warm-arc-w" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F5A623"></stop>
+      <stop offset="50%" stop-color="#F26B3A"></stop>
+      <stop offset="100%" stop-color="#EC3133"></stop>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(10,18)" fill="none" stroke-linecap="round" stroke-width="22">
+    <path d="M14 96 V60 a30 30 0 0 1 60 0 V96" stroke="url(#warm-arc-w)"></path>
+    <path d="M52 8 V44 a30 30 0 0 0 60 0 V8" stroke="#2E487B"></path>
+    <path d="M74 60 V96" stroke="url(#warm-arc-w)"></path>
+  </g>
+  <text x="146" y="92" font-family="Nunito, system-ui, sans-serif" font-weight="900" font-size="68" letter-spacing="-1" fill="#FFFFFF">nationlink</text>
+</svg>
